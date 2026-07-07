@@ -1,0 +1,17 @@
+repositories:
+  dex_text:
+    type: git
+    url: git@github.com:dh2u/dex_text.git
+    version: main
+  robot_interfaces:
+    type: git
+    url: git@github.com:dh2u/robot_interfaces.git
+    version: main
+  textile_detection:
+    type: git
+    url: git@github.com:dh2u/textile_detection.git
+    version: main
+  xarm_stack:
+    type: git
+    url: git@github.com:dh2u/xarm_stack.git
+    version: migration_ros2_to_api
